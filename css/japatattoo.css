@@ -1,0 +1,119 @@
+/* =========================================================
+   JapaTattoo — camada de adaptação (carregada por último)
+   Assinatura escrita no lugar de logo, espaços de foto prontos,
+   endereço e ajustes do nome na hero. Não altera as demais etapas.
+   ========================================================= */
+[hidden]{display:none!important}
+
+/* assinatura (só o nome escrito, sem logotipo) */
+.sig{font-family:var(--f-display);font-style:italic;font-weight:500;letter-spacing:-.01em;line-height:1;color:var(--bone)}
+.nav__brand .sig{font-size:1.45rem}
+.art__seal .sig,.orbit__core .sig{position:relative;text-align:center;text-shadow:0 0 28px rgba(170,176,184,.8)}
+.sig--seal{font-size:clamp(1.3rem,2.2vw,1.9rem)}
+.sig--core{font-size:clamp(1.2rem,2.6vw,2.4rem);line-height:.95}
+.sig--foot{font-size:1.9rem}
+@media (max-width:760px){.nav__brand .sig{font-size:1.3rem}}
+
+/* hero: "Japa" tem 4 letras (antes 6), então o nome cresce para manter o peso da composição */
+@media (min-width:901px) and (orientation:landscape){
+  .hero__name-a,.hero__name-b{font-size:clamp(3.6rem,8.6vw,10.4rem)}
+  .hero__name-a{margin-left:1.4vw}.hero__name-b{margin-right:1vw}
+}
+@media (max-width:900px) and (orientation:portrait),(max-width:700px){
+  .hero__name-a{font-size:clamp(4rem,27vw,9rem)}
+  .hero__name-b{font-size:clamp(2.4rem,15vw,5rem)}
+}
+
+/* galeria: peças ainda sem foto */
+.gx__empty{position:absolute;inset:0;overflow:hidden;
+  background:radial-gradient(90% 70% at 50% 115%,rgba(125,131,139,.42),transparent 70%),
+             repeating-linear-gradient(135deg,transparent 0 14px,rgba(236,227,217,.022) 14px 15px),linear-gradient(160deg,#0e0e10,#050304)}
+.gx:not(.is-filled) .gx__frame{cursor:default}
+.gx:not(.is-filled) .gx__hint,.gx:not(.is-filled) .gx__loupe{display:none}
+.gx.is-filled .gx__empty{display:none}
+.gx__t:empty,.gx__m:empty{display:none}
+.gx__frame .gx__empty::before{content:"";position:absolute;inset:10px;border:1px solid rgba(170,176,184,.22)}
+
+
+/* contato: endereço */
+.contact__item--addr span{white-space:normal;font-size:clamp(.98rem,1.2vw,1.15rem)}
+
+/* retrato do tatuador (espaço pronto para a foto) */
+.art__arch.slot{border:0}
+
+/* =========================================================
+   HERO — vídeo enviado pelo Japa (1280×720, sem áudio)
+   O vídeo e o poster compartilham a mesma geometria: o elemento é 10% mais alto que a
+   área visível e ancorado no topo, o que deixa de fora a faixa inferior (marca d'água do
+   gerador). O conteúdo do vídeo não é alterado.
+   ========================================================= */
+.hero__media{overflow:hidden;background:#06080a!important}
+.hero__media::before,.hero__video{
+  position:absolute;left:0;top:0;width:100%;height:110%;
+  object-fit:cover;object-position:60% 0;
+}
+.hero__media::before{content:"";background:url("../assets/video/poster.jpg") 60% 0/cover no-repeat}
+.hero.has-video .hero__video{transition:none}
+/* o vídeo não termina no mesmo quadro em que começa: nos últimos 0,7 s ele se dissolve
+   sobre o poster (= primeiro quadro), o que torna o loop contínuo (ver js/main.js) */
+
+@media (max-width:900px) and (orientation:portrait){
+  /* celular em pé: faixa de vídeo em largura total no topo, dissolvendo no preto onde começa o texto */
+  .hero__media{height:56svh;min-height:380px;
+    -webkit-mask-image:linear-gradient(180deg,#000 66%,transparent 100%);mask-image:linear-gradient(180deg,#000 66%,transparent 100%)}
+  .hero__media::before,.hero__video{object-position:56% 0;background-position:56% 0}
+  .hero__media::before{background-image:url("../assets/video/poster-mobile.jpg")}
+}
+@media (max-width:900px) and (max-height:700px) and (orientation:portrait){
+  .hero__media{height:50svh;min-height:280px}
+}
+@media (max-height:520px) and (orientation:landscape){
+  .hero__media{-webkit-mask-image:none;mask-image:none}
+}
+
+/* =========================================================
+   PORTFÓLIO — 11 fotografias reais (colagem do Japa)
+   Cada moldura segue a proporção da foto, para mostrar a tatuagem inteira.
+   ========================================================= */
+.gx-1{--c:1/7;--ar:490/655}
+.gx-3{--ar:488/644}
+.gx-4{--ar:508/650}
+.gx-5{--ar:459/633}
+.gx-6{--ar:521/617}
+.gx-8{--ar:430/585}
+.gx-9{--ar:519/617}
+.gx-10{--ar:483/655}
+/* 11ª peça: costas inteiras, grande e centralizada, antes do convite final */
+.gx-11{--c:4/10;--r:7;--ar:493/608;--ox:14px;--oy:14px;--mt:clamp(10px,2vw,30px)}
+.gal__end{grid-row:8}
+/* menos corte vertical no efeito de paralaxe (antes ~12%, agora ~7%) */
+.gx__frame img{top:-3.5%;height:107%;translate:0 calc(var(--p,0)*2.8%)}
+@media (max-width:760px){
+  .gx-1{--c:1/6;--ar:490/655}
+  .gx-3{--c:1/6;--ar:488/644}
+  .gx-4{--c:2/7;--ar:508/650}
+  .gx-5{--c:1/5;--ar:459/633}
+  .gx-6{--c:2/7;--ar:521/617}
+  .gx-8{--c:2/6;--ar:430/585}
+  .gx-9{--c:1/7;--ar:519/617}
+  .gx-10{--c:3/7;--ar:483/655}
+  .gx-11{--c:1/7;--ar:493/608}
+  .gal__end{grid-row:auto}
+}
+.gx-7 .gx__frame img{object-position:50% 80%}
+
+/* Retrato do Japa: a foto original é circular, então os dois quadros (Sobre e O tatuador) acompanham o círculo e a foto preenche tudo */
+.sobre__photo,.art__arch{aspect-ratio:1/1;border-radius:50%}
+.sobre__photo .slot__empty::before{border-radius:50%}
+.art__fig::before{border-radius:50%}
+.art__arch img{top:0;height:100%}
+@media (max-width:900px){
+  .sobre__grid{grid-template-columns:minmax(0,1fr);gap:40px}
+  .sobre__photo{transform:none;width:min(78vw,380px);justify-self:center}
+}
+
+/* Retrato do Japa: só a foto, preenchendo o círculo, sem sombras deslocadas nem contornos extras */
+.sobre__photo,.art__arch{border:0;box-shadow:none;background:#000}
+.art__fig::before,.art__arch::after,.sobre__photo::before,.art__arch::before{content:none!important;display:none!important}
+.sobre__photo img,.art__arch img{object-fit:cover;object-position:50% 50%}
+@media (max-width:900px){.sobre__photo{box-shadow:none}}

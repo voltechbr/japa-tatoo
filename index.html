@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JapaTattoo — Tatuador em Campo Largo, PR</title>
+<meta name="description" content="JapaTattoo, tatuador em Campo Largo, Paraná. Peça seu orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#050304">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preload" as="image" href="assets/video/poster-mobile-hd.jpg" media="(max-width:900px) and (orientation:portrait)">
+<link rel="preload" as="image" href="assets/video/poster-hd.jpg" media="(min-width:901px), (orientation:landscape)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/motion.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/reference.css">
+<link rel="stylesheet" href="css/etapa08.css">
+<link rel="stylesheet" href="css/etapa09.css">
+<link rel="stylesheet" href="css/simulador.css">
+<link rel="stylesheet" href="css/etapa12.css">
+<link rel="stylesheet" href="css/japatattoo.css">
+<link rel="stylesheet" href="css/etapa21.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/loader.css">
+<noscript><style>.jt-loader{display:none}</style></noscript>
+</head>
+<body>
+
+<!-- ============ TELA DE CARREGAMENTO (css/loader.css · js/loader.js) ============ -->
+<div class="jt-loader" id="jtLoader">
+<img class="jt-loader__logo" src="assets/logo/japatattoo-logo-branca.webp" width="760" height="760" alt="JapaTattoo" fetchpriority="high" decoding="async">
+<div class="jt-loader__bar" role="progressbar" aria-label="Carregando o site" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+<p class="jt-loader__msg">Carregando uma obra de arte...</p>
+</div>
+<script src="js/loader.js"></script>
+
+<a class="skip" href="#sobre">Pular para o conteúdo</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#hero" aria-label="JapaTattoo — início">
+    <span class="sig">JapaTattoo</span>
+  </a>
+  <nav class="nav__links" aria-label="Principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#portfolio">Portfólio</a>
+    <a href="#artista">O tatuador</a>
+    <a href="#simulador">Simulador</a>
+    <a href="#agendar" class="nav__cta" data-wa-msg="Olá, Japa! Vim pelo seu site e gostaria de pedir um orçamento de tatuagem.">Orçamento</a>
+  </nav>
+  <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<!-- ============ 01 · HERO ============ -->
+<section class="hero" id="hero" aria-label="Apresentação">
+
+  <!-- Vídeo de fundo (fontes definidas em js/main.js conforme a tela) -->
+  <div class="hero__media">
+    <video id="heroVideo" class="hero__video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video>
+  </div>
+
+  <!-- Camada escura sutil para leitura do texto -->
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="hero__glow" aria-hidden="true"></div>
+
+  <div class="hero__content">
+    <p class="hero__place">Campo Largo — Paraná</p>
+
+    <h1 class="hero__name">
+      <span class="hero__name-a" aria-hidden="true"><span>J</span><span>a</span><span>p</span><span>a</span></span>
+      <span class="hero__name-b" aria-hidden="true">Tattoo</span>
+      <span class="sr">JapaTattoo</span>
+    </h1>
+
+    <p class="hero__phrase">Do traço à sombra,<br>uma história na sua pele.</p>
+
+    <div class="hero__actions">
+      <a class="btn btn--solid" href="#agendar" data-wa-msg="Olá, Japa! Vim pelo seu site e gostaria de pedir um orçamento de tatuagem.">Pedir orçamento</a>
+      <a class="btn btn--ghost" href="#portfolio">Ver trabalhos</a>
+    </div>
+  </div>
+</section>
+
+<main>
+
+<!-- ============ MANIFESTO ============ -->
+<section class="manifesto" aria-label="Manifesto">
+  <p class="manifesto__label">Manifesto</p>
+  <div class="manifesto__card">
+    <h2>Tatuagem fica para sempre.<br>Tudo começa numa conversa.</h2>
+    <p>Cada projeto começa na sua referência, no lugar do corpo e no tamanho que você imagina. A partir daí, a ideia vira desenho e o desenho vira pele.</p>
+  </div>
+  <p class="manifesto__sign">JapaTattoo</p>
+</section>
+
+<!-- ============ 02 · SOBRE ============ -->
+<section class="sobre" id="sobre">
+  <span class="sobre__mark" aria-hidden="true">Japa</span>
+  <div class="wrap sobre__grid">
+    <!-- Retrato: salve assets/about/japa.jpg (carrega sozinho) -->
+    <figure class="sobre__photo slot" data-slot="about" data-name="japa" data-folder="about" data-alt="Retrato de JapaTattoo">
+      <div class="slot__empty" aria-hidden="true"></div>
+    </figure>
+
+    <div class="sobre__text">
+      <h2 class="display">Cada traço<br><em>começa numa conversa.</em></h2>
+      <p class="lead">JapaTattoo é tatuador em Campo Largo, no Paraná. Cada projeto parte da sua referência, do lugar do corpo e do tamanho que você imagina.</p>
+      <!-- Apresentação pessoal: quando o Japa enviar o texto, entra aqui como <p class="sobre__bio"> -->
+      <a class="textlink" href="#agendar" data-wa-msg="Olá, Japa! Vim pelo seu site e gostaria de saber mais sobre suas tatuagens.">Chamar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 · PORTFÓLIO ============ -->
+<section class="portfolio" id="portfolio">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 class="display">Pele<br><em>como tela.</em></h2>
+      <p class="sec-head__note">Trabalhos reais do Japa. Cada um abre espaço para o próximo capítulo do projeto de alguém.</p>
+    </header>
+  </div>
+
+  <div class="gal" id="gal">
+    <div class="wrap gal__intro">
+      <p class="gal__chap"><span>Capítulo I</span>Em destaque</p>
+    </div>
+    <div class="gal__stage">
+      <figure class="gx gx-1 is-filled" data-n="01">
+        <div class="gx__frame" tabindex="0" role="button" aria-label="Ampliar: Cristo e leão">
+          <img src="assets/portfolio/trabalho-01.jpg" alt="Costas tatuadas com Cristo de coroa de espinhos e um leão" width="490" height="655" loading="lazy" decoding="async">
+          <span class="gx__loupe" aria-hidden="true"></span>
+          <span class="gx__hint" aria-hidden="true">Ampliar</span>
+        </div>
+        <figcaption class="gx__cap"><span class="gx__no">01</span><span class="gx__t">Cristo e leão</span><span class="gx__m">Costas</span></figcaption>
+      </figure>
+      <figure class="gx gx-2 is-filled" data-n="02">
+        <div class="gx__frame" tabindex="0" role="button" aria-label="Ampliar: Cristo e pomba">
+          <img src="assets/portfolio/trabalho-02.jpg" alt="Braço tatuado com Cristo de coroa de espinhos e uma pomba" width="421" height="584" loading="lazy" decoding="async">
+          <span class="gx__loupe" aria-hidden="true"></span>
+          <span class="gx__hint" aria-hidden="true">Ampliar</span>
+        </div>
+        <figcaption class="gx__cap"><span class="gx__no">02</span><span class="gx__t">Cristo e pomba</span><span class="gx__m">Braço</span></figcaption>
+      </figure>
+      <figure class="gx gx-3 is-filled" data-n="03">
+        <div class="gx__frame" tabindex="0" role="button" aria-label="Ampliar: Leão coroado">
+          <img src="assets/portfolio/trabalho-03.jpg" alt="Peito tatuado com leão de coroa e inscrição em hebraico" width="488" height="644" loading="lazy" decoding="async">
+          <span class="gx__loupe" aria-hidden="true"></span>
+          <span class="gx__hint" aria-hidden="true">Ampliar</span>
+        </div>
+        <figcaption class="gx__cap"><span class="gx__no">03</span><span class="gx__t">Leão coroado</span><span class="gx__m">Peito</span></figcaption>
+      </figure>
+      <figure class="gx gx-4 gx--side is-filled" data-n="04">
+        <div class="gx__frame" tabindex="0" role="button" aria-label="Ampliar: Mulher e cabeça de urso">
+          <img src="assets/portfolio/trabalho-04.jpg" alt="Braço tatuado com mulher usando um cocar de cabeça de urso" width="508" height="650" loading="lazy" decoding="async">
+          <span class="gx__loupe" aria-hidden="true"></span>
+          <span class="gx__hint" aria-hidden="true">Ampliar</span>
+        </div>
+        <figcaption class="gx__cap"><span class="gx__no">04</span><span class="gx__t">Mulher e cabeça de urso</span><span class="gx__m">Braço</span></figcaption>
+      </figure>
+      <div class="gal__quote">
+        <p class="gal__chap"><span>Capítulo II</span>Traço e pele</p>
+        <p class="gal__big">Da sombra, o <em>traço.</em></p>
+        <p class="gal__small">Uma história para levar na pele.</p>
+      </div>
+      <figure class="gx gx-5 is-filled" data-n="05">
+        <div class="gx__frame" tabindex="0" role="button" aria-label="Ampliar: Águia, âncora e escudo">
+          <img src="assets/portfolio/trabalho-05.jpg" alt="Perna tatuada com águia, âncora e escudo do Corinthians" width="459" height="633" loading="lazy" decoding="async">
+          <span class="gx__loupe" aria-hidden="true"></span>
+          <span class="gx__hint" aria-hidden="true">Ampliar</span>
+        </div>
+        <figcaption class="gx__cap"><span class="gx__no">05</span><span class="gx__t">Águia, âncora e escudo</span><span class="gx__m">Perna</span></figcaption>
+      </figure>
+      <figure class="gx gx-6 is-filled" data-n="06">
+        <div class="gx__frame" tabindex="0" role="button" aria-label="Ampliar: Caveira com elmo">
+          <img src="assets/portfolio/trabalho-06.jpg" alt="Braço tatuado com caveira de elmo, pássaros e bússola" width="521" height="617" loading="lazy" decoding="async">
+          <span class="gx__loupe" aria-hidden="true"></span>
+          <span class="gx__hint" aria-hidden="true">Ampliar</span>
+        </div>
+        <figcaption class="gx__cap"><span class="gx__no">06</span><span class="gx__t">Caveira com elmo</span><span class="gx__m">Braço</span></figcaption>
+      </figure>
+      <figure class="gx gx-7 is-filled" data-n="07">
+        <div class="gx__frame" tabindex="0" role="button" aria-label="Ampliar: Anjos entre nuvens">
+          <img src="assets/portfolio/trabalho-07.jpg" alt="Pescoço tatuado com anjos em meio a nuvens" width="438" height="617" loading="lazy" decoding="async">
+          <span class="gx__loupe" aria-hidden="true"></span>
+          <span class="gx__hint" aria-hidden="true">Ampliar</span>
+        </div>
+        <figcaption class="gx__cap"><span class="gx__no">07</span><span class="gx__t">Anjos entre nuvens</span><span class="gx__m">Pescoço</span></figcaption>
+      </figure>
+      <div class="gal__fine">
+        <p class="gal__chap"><span>Capítulo III</span>Nos detalhes</p>
+        <p class="gal__small">Cada ponto, cada linha, cada sombra no lugar certo.</p>
+      </div>
+      <figure class="gx gx-8 is-filled" data-n="08">
+        <div class="gx__frame" tabindex="0" role="button" aria-label="Ampliar: Mulher e notas de dinheiro">
+          <img src="assets/portfolio/trabalho-08.jpg" alt="Antebraço tatuado com rosto de mulher e notas de dinheiro" width="430" height="585" loading="lazy" decoding="async">
+          <span class="gx__loupe" aria-hidden="true"></span>
+          <span class="gx__hint" aria-hidden="true">Ampliar</span>
+        </div>
+        <figcaption class="gx__cap"><span class="gx__no">08</span><span class="gx__t">Mulher e notas de dinheiro</span><span class="gx__m">Antebraço</span></figcaption>
+      </figure>
+      <figure class="gx gx-9 gx--r is-filled" data-n="09">
+        <div class="gx__frame" tabindex="0" role="button" aria-label="Ampliar: Guerreiro de elmo alado">
+          <img src="assets/portfolio/trabalho-09.jpg" alt="Ombro e braço tatuados com guerreiro de elmo alado e um olho" width="519" height="617" loading="lazy" decoding="async">
+          <span class="gx__loupe" aria-hidden="true"></span>
+          <span class="gx__hint" aria-hidden="true">Ampliar</span>
+        </div>
+        <figcaption class="gx__cap"><span class="gx__no">09</span><span class="gx__t">Guerreiro de elmo alado</span><span class="gx__m">Ombro e braço</span></figcaption>
+      </figure>
+      <figure class="gx gx-10 is-filled" data-n="10">
+        <div class="gx__frame" tabindex="0" role="button" aria-label="Ampliar: Cena com figuras">
+          <img src="assets/portfolio/trabalho-10.jpg" alt="Antebraço tatuado com uma cena de figuras em preto e cinza" width="483" height="655" loading="lazy" decoding="async">
+          <span class="gx__loupe" aria-hidden="true"></span>
+          <span class="gx__hint" aria-hidden="true">Ampliar</span>
+        </div>
+        <figcaption class="gx__cap"><span class="gx__no">10</span><span class="gx__t">Cena com figuras</span><span class="gx__m">Antebraço</span></figcaption>
+      </figure>
+      <figure class="gx gx-11 is-filled" data-n="11">
+        <div class="gx__frame" tabindex="0" role="button" aria-label="Ampliar: Leão, Cristo e cruzes">
+          <img src="assets/portfolio/trabalho-11.jpg" alt="Costas tatuadas com leão, Cristo de coroa de espinhos e três cruzes" width="493" height="608" loading="lazy" decoding="async">
+          <span class="gx__loupe" aria-hidden="true"></span>
+          <span class="gx__hint" aria-hidden="true">Ampliar</span>
+        </div>
+        <figcaption class="gx__cap"><span class="gx__no">11</span><span class="gx__t">Leão, Cristo e cruzes</span><span class="gx__m">Costas</span></figcaption>
+      </figure>
+      <div class="gal__end">
+        <p>Quer ver mais trabalhos?</p>
+        <a class="btn btn--ghost" href="#agendar" data-wa-msg="Olá, Japa! Vim pelo seu site e gostaria de ver mais trabalhos seus.">Pedir mais fotos no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============ A ARTISTA POR TRÁS DA TINTA ============ -->
+<!-- Retrato: assets/about/japa.jpg (carrega sozinho, o mesmo arquivo da seção Sobre) -->
+<section class="art" id="artista" aria-labelledby="artTitle">
+  <div class="art__ink" aria-hidden="true"><img src="assets/artista/tinta.webp" alt="" width="1720" height="780" loading="lazy" decoding="async"></div>
+  <div class="wrap art__grid">
+    <div class="art__fig">
+      <div class="art__seal" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><defs><path id="artCircle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+        <text><textPath href="#artCircle">JapaTattoo · Campo Largo · Paraná · Tatuagem · </textPath></text></svg>
+        <span class="sig sig--seal">Japa</span>
+      </div>
+      <div class="art__arch slot" data-folder="about" data-name="japa" data-alt="Retrato de JapaTattoo">
+        <div class="slot__empty" aria-hidden="true"></div>
+      </div>
+      <span class="art__tag" aria-hidden="true">Japa<br>Tattoo</span>
+    </div>
+
+    <div class="art__text">
+      <p class="art__eyebrow">Campo Largo — Paraná</p>
+      <h2 class="display art__title" id="artTitle">O tatuador<br>por trás<br><em>da tinta</em></h2>
+      <p class="art__lead">Antes da agulha, vem a conversa.</p>
+      <p class="art__body">No JapaTattoo, tudo começa pela sua ideia: a referência, o lugar do corpo e o tamanho que você imagina. A partir daí, o desenho ganha forma.</p>
+      <div class="art__cta">
+        <a class="btn btn--solid" href="#agendar" data-wa-msg="Olá, Japa! Vim pelo seu site e gostaria de saber mais sobre suas tatuagens.">Falar com o Japa</a>
+        <a class="textlink" href="#agendar" data-wa-msg="Olá, Japa! Vim pelo seu site e gostaria de pedir um orçamento de tatuagem.">+55 41 99861-2706</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 · ESTILOS (oculta até o Japa informar os estilos) ============
+     Para ativar: remova o atributo hidden, adicione os itens <li class="style"> (h3 + p) em #stylesList e um bloco
+     <div class="shots shots--a|b|c|d|e"> por item em #stylesStage (com as fotos reais), e recoloque o link no menu. -->
+<section class="estilos" id="estilos" hidden>
+  <div class="wrap estilos__grid">
+    <header class="estilos__head">
+      <h2 class="display">Estilos e<br><em>especialidades</em></h2>
+      <p class="sec-head__note">Passe por cada caminho e veja o trabalho do Japa.</p>
+    </header>
+    <div class="estilos__list">
+      <ul class="styles" id="stylesList"></ul>
+      <a class="btn btn--ghost estilos__cta" id="stylesCta" href="#agendar" data-msg-style data-msg="Olá, Japa! Vim pelo seu site e gostaria de pedir um orçamento de tatuagem." data-label-wa="Quero uma tattoo neste estilo" data-label-ig="Quero uma tattoo neste estilo">Quero uma tattoo neste estilo</a>
+    </div>
+    <div class="estilos__stage" id="stylesStage"></div>
+  </div>
+</section>
+
+<!-- ============ 05 · SIMULADOR 3D ============ -->
+<section class="sim" id="simulador" aria-label="Simulador de tatuagem">
+  <div class="wrap">
+    <header class="sim-head">
+      <h2 class="display">Veja no corpo<br><em>antes de fechar.</em></h2>
+      <p class="sec-head__note">Escolha um desenho e toque no corpo. É uma prévia para conversar com o Japa, não o resultado final.</p>
+    </header>
+
+    <div class="stg" id="simView">
+      <canvas id="simCanvas" aria-label="Modelo 3D para testar tatuagens. Arraste para girar."></canvas>
+      <p class="stg__fallback" id="simFallback" hidden>Seu navegador não conseguiu iniciar o 3D (WebGL). Tente outro navegador ou atualize o atual.</p>
+      <div class="stg__hots" id="simHots"></div>
+
+      <div class="stg__top">
+        <div class="glass tabs" id="simSex" role="group" aria-label="Modelo"><button type="button" class="is-on" data-sex="f">Feminino</button><button type="button" data-sex="m">Masculino</button></div>
+        <div class="glass tones" id="simTones" role="group" aria-label="Tom de pele"></div>
+      </div>
+
+      <p class="glass stg__guide" id="simGuide"><span>Toque no corpo para aplicar a tatuagem</span></p>
+
+      <div class="glass stg__rail" role="group" aria-label="Visão">
+        <button type="button" id="simTurn" title="Ver o outro lado" aria-label="Ver o outro lado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.7-6"/><path d="M20 4v5h-5"/></svg></button>
+        <button type="button" id="simIn" title="Aproximar" aria-label="Aproximar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg></button>
+        <button type="button" id="simOut" title="Afastar" aria-label="Afastar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12"/></svg></button>
+      </div>
+
+      <div class="glass stg__tools" id="simTools" role="group" aria-label="Ajustar a tatuagem">
+        <span class="tl__where" id="simWhere"></span>
+        <button type="button" id="simFit" class="tl__fit" title="Ajustar tamanho, posição e rotação à região do corpo" aria-label="Enquadrar na região"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V5h4M20 9V5h-4M4 15v4h4M20 15v4h-4"/><path d="M9 12h6M12 9v6"/></svg><span>Enquadrar</span></button>
+        <label class="tl__size"><span>Tamanho</span><input type="range" id="simSize" min="3" max="60" step="1" value="10" aria-label="Tamanho da tatuagem"><output id="simSizeV">10 cm</output></label>
+        <label class="tl__size tl__rot"><span>Rotação</span><input type="range" id="simRot" min="-180" max="180" step="5" value="0" aria-label="Rotação da tatuagem"><output id="simRotV">0°</output></label>
+        <span class="tl__btns">
+          <button type="button" id="simFlip" title="Espelhar" aria-label="Espelhar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18" stroke-dasharray="2 3"/><path d="M8 7 3 17h5z"/><path d="M16 7l5 10h-5z"/></svg></button>
+          <button type="button" id="simFocus" title="Ver de perto" aria-label="Ver de perto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/><circle cx="12" cy="12" r="2.4"/></svg></button>
+          <button type="button" id="simNew" title="Adicionar outra tatuagem" aria-label="Adicionar outra tatuagem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          <button type="button" id="simDel" title="Remover" aria-label="Remover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/></svg></button>
+        </span>
+      </div>
+
+      <div class="glass tray" id="simDesigns" role="group" aria-label="Desenhos"></div>
+      <p class="glass stg__toast" id="simToast" role="status"></p>
+    </div>
+
+    <div class="sim-foot">
+      <p class="sim-foot__note">Arraste para girar · arraste a tatuagem para mover · “Enquadrar” ajusta à região <button type="button" class="linkbtn" id="simClear" hidden>Limpar tudo</button><span id="simCount"></span></p>
+      <div class="sim-foot__btns"><button type="button" class="btn btn--ghost" id="simShot">Salvar imagem</button><a class="btn btn--solid" href="#agendar" data-wa-msg="Olá, Japa! Testei uma tatuagem no simulador do seu site e gostaria de pedir um orçamento.">Pedir orçamento</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 · DEPOIMENTOS ============ -->
+<!-- Depoimentos reais: preencher CONFIG.depoimentos em js/main.js. Vazio = estado de espera, sem textos fictícios. -->
+<section class="depo" id="depoimentos">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 class="display">Quem já <em>carrega</em><br>uma história.</h2>
+      <p class="sec-head__note">Relatos de clientes, nas palavras de cada um.</p>
+    </header>
+
+    <div class="depo__row" id="depoList">
+      <div class="depo__empty">
+        <span class="depo__glyph" aria-hidden="true">“</span>
+        <p>Aqui ficam as palavras de quem já tatuou com o Japa.</p>
+      </div>
+    </div>
+
+    <a class="textlink depo__cta" id="depoCta" href="#agendar" data-msg="Olá, Japa! Fiz uma tatuagem com você e quero deixar meu depoimento." data-label-wa="Já tatuou com o Japa? Envie o seu" data-label-ig="Já tatuou com o Japa? Envie o seu">Já tatuou com o Japa? Envie o seu</a>
+  </div>
+</section>
+
+<!-- ============ PROTOCOLO ============ -->
+<section class="protocolo" id="protocolo">
+  <div class="wrap">
+    <h2 class="display protocolo__title">Protocolo</h2>
+    <p class="protocolo__sub">Em qualquer um dos dois canais, envie de uma vez:</p>
+    <div class="orbit" id="orbit" data-active="1">
+      <svg class="orbit__svg" viewBox="0 0 1000 600" aria-hidden="true">
+        <circle class="ring ring--b" cx="500" cy="300" r="258"/>
+        <circle class="ring ring--a" cx="500" cy="300" r="176"/>
+        <path class="line" data-n="1" pathLength="1" d="M 500 300 C 410 262, 300 190, 190 150"/>
+        <path class="line" data-n="2" pathLength="1" d="M 500 300 C 590 262, 700 190, 810 150"/>
+        <path class="line" data-n="3" pathLength="1" d="M 500 300 C 500 380, 500 450, 500 520"/>
+      </svg>
+      <div class="orbit__core"><span class="sig sig--core">Japa<br>Tattoo</span></div>
+      <ol class="orbit__nodes">
+        <li class="node" data-n="1" style="--x:19;--y:25" tabindex="0"><span class="node__n">1</span><p><strong>A referência</strong> do desenho que você deseja tatuar.</p></li>
+        <li class="node" data-n="2" style="--x:81;--y:25" tabindex="0"><span class="node__n">2</span><p><strong>O local do corpo</strong> onde pretende fazer a tatuagem.</p></li>
+        <li class="node" data-n="3" style="--x:50;--y:86" tabindex="0"><span class="node__n">3</span><p><strong>O tamanho aproximado</strong> que gostaria da tattoo, em centímetros.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 · AGENDAMENTO E CONTATO ============ -->
+<section class="agendar" id="agendar">
+  <div class="wrap agendar__grid">
+    <div class="agendar__intro">
+      <h2 class="display">Vamos tirar<br><em>sua ideia do papel.</em></h2>
+      <p class="lead">O orçamento sai pelo WhatsApp. Chame o Japa e comece por lá.</p>
+
+      <div class="contact">
+        <a class="contact__item contact__item--wa" id="waLink" href="https://wa.me/5541998612706" target="_blank" rel="noopener" data-msg="Olá, Japa! Vi seu site e quero pedir um orçamento de tatuagem. Vou te enviar a referência, o local do corpo e o tamanho aproximado.">
+          <small>WhatsApp</small>
+          <span id="waText">+55 41 99861-2706</span>
+        </a>
+        <a class="contact__item contact__item--addr" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Xavier+da+Silva+1619+Campo+Largo+PR" target="_blank" rel="noopener">
+          <small>Endereço</small>
+          <span>Rua Xavier da Silva, nº 1619, Sala 11</span>
+        </a>
+        <p class="contact__city">Centro — Campo Largo, PR</p>
+      </div>
+
+
+      <p class="measure">Quanto mais informações você enviar, mais fácil será entender o que você deseja e preparar um orçamento de acordo com o seu projeto.</p>
+    </div>
+
+    <form class="form" id="quoteForm" novalidate>
+      <p class="form__title">Prefere montar a mensagem aqui?</p>
+      <label>
+        <span>Sua ideia ou referência</span>
+        <textarea name="ideia" rows="3" placeholder="Descreva o desenho ou cole um link de referência"></textarea>
+      </label>
+      <label>
+        <span>Local do corpo</span>
+        <input name="local" type="text" placeholder="Ex.: antebraço, panturrilha, mão">
+      </label>
+      <label>
+        <span>Tamanho aproximado (cm)</span>
+        <input name="tamanho" type="text" inputmode="numeric" placeholder="Ex.: 15">
+      </label>
+      <button class="btn btn--solid btn--block" type="submit">Enviar pelo WhatsApp</button>
+      <p class="form__hint" id="formHint">Envie também a imagem de referência na conversa.</p>
+    </form>
+  </div>
+
+  <div class="wrap guide">
+    <figure class="guide__art">
+      <img src="assets/medidas.png" alt="Guia de medidas usando a mão: 20, 15, 10, 5, 2 e 1 centímetro" width="455" height="437" loading="lazy" decoding="async">
+    </figure>
+    <div class="guide__text">
+      <h3>Dicas de como medir sua tattoo para um orçamento mais exato</h3>
+      <p>Não tem régua à mão? Compare o tamanho que você imagina com a mão, como nos exemplos ao lado.</p>
+      <p class="guide__note">As medidas não são exatas e podem variar de acordo com cada pessoa.</p>
+      <p class="guide__thanks">Obrigado pela preferência e confiança no meu trabalho.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="lb" id="lb" hidden><button type="button" class="lb__x" aria-label="Fechar">×</button><img alt=""></div>
+
+<footer class="foot foot--cols">
+  <div class="foot__brand">
+    <span class="sig sig--foot">JapaTattoo</span>
+    <p>Rua Xavier da Silva, 1619, Sala 11<br>Centro · Campo Largo, PR</p>
+  </div>
+  <nav aria-label="Rodapé">
+    <h4>Navegar</h4>
+    <ul><li><a href="#sobre">Sobre</a></li><li><a href="#portfolio">Portfólio</a></li><li><a href="#artista">O tatuador</a></li><li><a href="#simulador">Simulador</a></li></ul>
+  </nav>
+  <div>
+    <h4>Contato</h4>
+    <ul><li><a href="#agendar" data-wa-msg="Olá, Japa! Vim pelo seu site e gostaria de pedir um orçamento de tatuagem.">Pedir orçamento</a></li><li><a href="https://wa.me/5541998612706" target="_blank" rel="noopener">+55 41 99861-2706</a></li><li><a href="#hero">Voltar ao topo</a></li></ul>
+  </div>
+  <p class="foot__legal">© JapaTattoo</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/sections.js"></script>
+<script src="js/motion.js"></script>
+<script src="js/reference.js"></script>
+<script src="js/etapa08.js"></script>
+<script src="js/etapa09.js"></script>
+<script src="js/cursor.js"></script>
+<script src="js/etapa12.js"></script>
+<script src="js/etapa21.js"></script>
+<script src="js/simulator.bundle.js"></script>
+</body>
+</html>
